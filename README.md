@@ -5,6 +5,5 @@ ___
 
 - 🧶Atualmente não trabalho
 - 📚Hoje estudo **Java** e **C** e busco sempre melhorar
-- 😀Pronomes: ele/dele
 ____
  <img src="https://github.com/Nighty3098/DevIcons/blob/main/badges/badges_java.png?raw=true" width="60px" /> <img src="https://github.com/Nighty3098/DevIcons/blob/main/badges/badges_c.png?raw=true" width="60px" />       
