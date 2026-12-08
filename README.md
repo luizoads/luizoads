@@ -24,8 +24,12 @@ Faço o Ensino Médio integrado ao curso técnico em Informática em uma institu
 **Linguagens**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,java,python,c,cpp,html,css" alt="Linguagens" />
+  <img src="https://skillicons.dev/icons?i=php,java,python,c,cpp,html,css,js" alt="Linguagens" />
 </p>
+
+**Frameworks**
+
+<img src="https://skillicons.dev/icons?i=laravel" alt="Frameworks" />
 
 **Banco de dados**
 
