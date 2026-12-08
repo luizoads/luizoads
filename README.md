@@ -1,26 +1,56 @@
-## Olá, eu sou o LuizOAdS, abreviação para Luiz Otávio Alves da Silva 👋
-___
+<h1 align="center">Olá, eu sou o Luiz Otávio 👋</h1>
 
-Atualmente estudo e estou cursando o Ensino Médio por uma instituição federal de ensino juntamente com um curso técnico em informática. Pretendo me formar na área, talvez em Engenharia da Computação.
+<p align="center">
+  <b>LuizOAdS</b> · Luiz Otávio Alves da Silva<br/>
+  Estudante de Informática · Futuro Engenheiro da Computação
+</p>
 
-- 📚 Adoro **PHP**, estudo **Java**, já passei por **C** e um pouco de **C++** teórico com livros. Hoje busco me desafiar e melhorar em práticas de engenharia de software, além somente da programação crua.
+---
 
-____
+### 👨‍💻 Sobre mim
 
-### 🛠️ Tecnologias e Linguagens
+Faço o Ensino Médio integrado ao curso técnico em Informática em uma instituição federal de ensino e pretendo seguir carreira na área, possivelmente com **Engenharia da Computação**.
 
-<div align="left">
-  <img src="https://github.com/Nighty3098/DevIcons/blob/main/badges/badges_php.png?raw=true" width="60px" alt="PHP" />
-  <img src="https://github.com/Nighty3098/DevIcons/blob/main/badges/badges_java.png?raw=true" width="60px" alt="Java" />
-  <img src="https://github.com/Nighty3098/DevIcons/blob/main/badges/badges_python.png?raw=true" width="60px" alt="Python" />
-  <img src="https://github.com/Nighty3098/DevIcons/blob/main/badges/badges_c.png?raw=true" width="60px" alt="C" />
-  <img src="https://github.com/Nighty3098/DevIcons/blob/main/badges/badges_cpp.png?raw=true" width="60px" alt="C++" />
-</div>
+- 🐘 Apaixonado por **PHP**, a linguagem com a qual mais gosto de construir
+- ☕ Aprofundando meus estudos em **Java** e orientação a objetos
+- 🔧 Já passei por **C** e estudei **C++** na teoria, com livros
+- 🎯 Meu foco agora: ir além da programação crua, com **boas práticas de engenharia de software**, código limpo e organização de projetos
+- 🌱 Aprendendo sempre, e gosto de desafios que me tirem da zona de conforto
 
-<br/>
+---
+
+### 🛠️ Tecnologias e Ferramentas
+
+**Linguagens**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,java,python,c,cpp,html,css" alt="Linguagens" />
+</p>
+
+**Banco de dados**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
+</p>
+
+**Ferramentas e versionamento**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,eclipse,vscode" alt="Ferramentas" />
+</p>
+
+---
 
 ### 📊 Estatísticas no GitHub
 
-<div align="left">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=luizoads&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas por luizoads" />
-</div>
+<p>
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=luizoads&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&v=2" alt="Linguagens mais usadas por luizoads" />
+</p>
+
+---
+
+### 📫 Vamos conversar?
+
+Fique à vontade para explorar meus repositórios e trocar ideias sobre programação.
+
+luizoads.dev@gmail.com
