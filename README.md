@@ -48,7 +48,7 @@ Faço o Ensino Médio integrado ao curso técnico em Informática em uma institu
 ### 📊 Estatísticas no GitHub
 
 <p>
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=luizoads&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&v=2" alt="Linguagens mais usadas por luizoads" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=luizoads&layout=compact&theme=tokyonight&hide_border=true&langs_count=99&v=2" alt="Linguagens mais usadas por luizoads" />
 </p>
 
 ---
