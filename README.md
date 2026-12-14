@@ -1,60 +1,58 @@
-<h1 align="center">Olá, eu sou o Luiz Otávio 👋</h1>
-
-<p align="center">
+<h1 align="center">Hello, I'm Luiz Otávio 👋</h1><p align="center">
   <b>LuizOAdS</b> · Luiz Otávio Alves da Silva<br/>
-  Estudante de Informática · Futuro Engenheiro da Computação
+  Computer Science Student · Aspiring Computer Engineer
 </p>
 
 ---
 
-### 👨‍💻 Sobre mim
+👨‍💻 About Me
 
-Faço o Ensino Médio integrado ao curso técnico em Informática em uma instituição federal de ensino e pretendo seguir carreira na área, possivelmente com **Engenharia da Computação**.
+I'm pursuing a High School diploma integrated with a technical degree in Information Technology at a federal educational institution, and I intend to build a career in the field, possibly in Computer Engineering.
 
-- 🐘 Apaixonado por **PHP**, a linguagem com a qual mais gosto de construir
-- ☕ Aprofundando meus estudos em **Java** e orientação a objetos
-- 🔧 Já passei por **C** e estudei **C++** na teoria, com livros
-- 🎯 Meu foco agora: ir além da programação crua, com **boas práticas de engenharia de software**, código limpo e organização de projetos
-- 🌱 Aprendendo sempre, e gosto de desafios que me tirem da zona de conforto
+- 🐘 Passionate about PHP, the language I enjoy building with the most
+- ☕ Deepening my knowledge of Java and object-oriented programming
+- 🔧 I've already worked with C and studied C++ theoretically through books
+- 🎯 My current focus: going beyond raw programming by adopting software engineering best practices, clean code, and project organization
+- 🌱 Always learning and enjoying challenges that push me out of my comfort zone
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+🛠️ Technologies & Tools
 
-**Linguagens**
+Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,java,python,c,cpp,html,css,js" alt="Linguagens" />
+  <img src="https://skillicons.dev/icons?i=php,java,python,c,cpp,html,css,js" alt="Languages" />
 </p>
 
-**Frameworks**
+Frameworks
 
 <img src="https://skillicons.dev/icons?i=laravel" alt="Frameworks" />
 
-**Banco de dados**
+Databases
 
 <p>
   <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
 </p>
 
-**Ferramentas e versionamento**
+Tools & Version Control
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,eclipse,vscode" alt="Ferramentas" />
+  <img src="https://skillicons.dev/icons?i=git,github,eclipse,vscode" alt="Tools" />
 </p>
 
 ---
 
-### 📊 Estatísticas no GitHub
+📊 GitHub Statistics
 
 <p>
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=luizoads&layout=compact&theme=tokyonight&hide_border=true&langs_count=99&v=2" alt="Linguagens mais usadas por luizoads" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=luizoads&layout=compact&theme=tokyonight&hide_border=true&langs_count=99&v=2" alt="Most used languages by luizoads" />
 </p>
 
 ---
 
-### 📫 Vamos conversar?
+📫 Let's Connect!
 
-Fique à vontade para explorar meus repositórios e trocar ideias sobre programação.
+Feel free to explore my repositories and exchange ideas about programming.
 
 luizoads.dev@gmail.com
